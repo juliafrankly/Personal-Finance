@@ -1,0 +1,5 @@
+Inkomst|39e8beef-4526-48b4-9b04-d2cd66e40ff2|20500.0|Lön|2025-06-25
+Utgift|0371379b-a742-4902-9846-bb81d1aadcc1|12344.0|Hyra|2025-06-30
+Inkomst|52e40842-fc7e-4a1c-9e0e-f01e8ad9cb92|14356.0|CSN|2025-09-25
+Utgift|bc99f359-b1f4-4b1f-abe4-a38bc80039f2|1639.0|IKEA X Gustaf Westman|2025-09-26
+Utgift|fd7af69a-d8ce-411d-81e0-8f4c684e6849|102.0|Godis|2025-09-27
